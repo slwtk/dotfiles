@@ -1,0 +1,22 @@
+[push]
+    default = current
+    autoSetupRemote = true
+
+[core]
+    quotepath = false
+    pager = less -FRX
+
+[pull]
+    rebase = true
+
+[format]
+    pretty = oneline
+
+[log]
+    abbrevCommit = true
+
+[alias]
+    lg = log --all --graph --oneline --decorate -20
+
+[include]
+    path = ~/.gitconfig.local

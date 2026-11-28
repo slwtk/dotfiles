@@ -1,0 +1,30 @@
+{
+  "icon_theme": "Warm Charmed Icons",
+  "theme": "One Dark",
+  "project_panel": {
+    "dock": "left",
+  },
+  "soft_wrap": "none",
+  "soft_wrap_indent": "same",
+  "buffer_line_height": "comfortable",
+  "auto_indent": "syntax_aware",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "base_keymap": "JetBrains",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "terminal": {
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "copy_on_select": true,
+    "font_family": "JetBrainsMono Nerd Font Mono",
+    "font_size": 14
+  }
+}

@@ -1,0 +1,23 @@
+# Private configuration
+.env
+.env.*
+*.local
+secrets.zsh
+hosts.yml
+
+# Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backup and temporary files
+*.bak
+*.swp
+*.tmp
+*~
+
+# Application state
+.zsh_history
+.cache/
+.local/
