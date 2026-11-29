@@ -22,6 +22,7 @@ Personal configuration files for my Linux workstations.
 - `.config/` — shared application configurations
 - `arch/.config/` — Arch-specific desktop configuration
 - `arch/packages/` — Arch Linux package lists
+- `ubuntu/packages/` — Ubuntu package lists and manual installation instructions
 - Root dotfiles — shared shell and Git configuration
 
 ## Package lists
@@ -48,6 +49,18 @@ Plugin versions are tracked in `lazy-lock.json`.
 
 Hyprland uses Lua configuration. Noctalia settings are stored as an exported TOML configuration.
 
+### Ubuntu
+
+- APT for standard terminal tools.
+- Snap for Neovim.
+- GitHub Releases for Tree-sitter CLI.
+- See [manual installation instructions](ubuntu/packages/manual.md).
+
 ## Security
 
 Credentials, private VPN configurations, local secrets, caches and generated theme files are not tracked.
+
+Local configuration files:
+
+- `~/.gitconfig.local` — Git identity and authentication settings.
+- `~/.config/zsh/secrets.zsh` — private environment variables.
