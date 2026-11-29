@@ -21,3 +21,9 @@ hosts.yml
 .zsh_history
 .cache/
 .local/
+
+# Generated theme files
+arch/.config/hypr/noctalia.lua
+
+# Local configuration backups
+*.pre-screenshot

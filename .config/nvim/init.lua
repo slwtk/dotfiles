@@ -57,12 +57,11 @@ require("lazy").setup({
 
     {
         "nvim-treesitter/nvim-treesitter",
-        branch = "master",
+        branch = "main",
         build = ":TSUpdate",
         lazy = false,
-        main = "nvim-treesitter.configs",
-        opts = {
-            ensure_installed = {
+        config = function()
+            require("nvim-treesitter").install({
                 "lua",
                 "python",
                 "bash",
@@ -70,13 +69,34 @@ require("lazy").setup({
                 "yaml",
                 "toml",
                 "markdown",
+                "markdown_inline",
                 "java",
                 "kotlin",
+                "html",
+            })
+
+            vim.api.nvim_create_autocmd("FileType", {
+                callback = function(args)
+                    pcall(vim.treesitter.start, args.buf)
+                end,
+            })
+        end,
+    },
+    {
+        "MeanderingProgrammer/render-markdown.nvim",
+            ft = { "markdown" },
+            dependencies = {
+                "nvim-treesitter/nvim-treesitter",
+                {
+                    "nvim-mini/mini.icons",
+                    opts = {},
+                },
             },
-            highlight = {
-                enable = true,
+            opts = {
+                latex = {
+                    enabled = false,
+                },
             },
-        },
     },
 })
 
@@ -87,4 +107,8 @@ vim.keymap.set("n", "<leader>w", "<cmd>w<cr>", {
 
 vim.keymap.set("n", "<leader>q", "<cmd>q<cr>", {
     desc = "Quit",
+})
+
+vim.keymap.set("n", "<leader>m", "<cmd>RenderMarkdown toggle<cr>", {
+    desc = "Toggle Markdown rendering",
 })
