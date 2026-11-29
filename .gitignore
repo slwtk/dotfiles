@@ -1,0 +1,29 @@
+# Private configuration
+.env
+.env.*
+*.local
+secrets.zsh
+hosts.yml
+
+# Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backup and temporary files
+*.bak
+*.swp
+*.tmp
+*~
+
+# Application state
+.zsh_history
+.cache/
+.local/
+
+# Generated theme files
+arch/.config/hypr/noctalia.lua
+
+# Local configuration backups
+*.pre-screenshot

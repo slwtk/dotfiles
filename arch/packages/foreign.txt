@@ -1,0 +1,11 @@
+amneziavpn-bin
+amneziawg-go
+amneziawg-go-debug
+amneziawg-tools
+amneziawg-tools-debug
+bibata-cursor-theme-bin
+cpro-ngate-beta
+cryptopro-csp-kc1-local
+luciole-git
+redhat-fonts
+sddm-silent-theme
